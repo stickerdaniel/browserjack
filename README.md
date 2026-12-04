@@ -1,5 +1,8 @@
 # Browserjack: OpenAI Codex browser bridge for MCP
 
+> [!IMPORTANT]
+> This repository is archived and gets no updates. For browser automation from agents, use [agent-browser](https://github.com/vercel-labs/agent-browser).
+
 [![CI](https://github.com/stickerdaniel/browserjack/actions/workflows/ci.yml/badge.svg)](https://github.com/stickerdaniel/browserjack/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/browserjack.svg)](https://www.npmjs.com/package/browserjack)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
